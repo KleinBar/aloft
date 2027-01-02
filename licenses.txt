@@ -118,3 +118,10 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+RECORDINGS OF INSTRUMENTS
+The soundtracks are played on recordings from two libraries that Versilian
+Studios and Sam Gossner have given to the public domain (CC0 1.0):
+VCSL, the Versilian Community Sample Library, https://github.com/sgossner/VCSL
+VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE
